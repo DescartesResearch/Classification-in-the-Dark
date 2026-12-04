@@ -168,9 +168,13 @@ If you use this software or these configurations, please cite the paper and this
 ```bibtex
 @inproceedings{HoSvEnPrKo-ClassifyingDark2026,
   author = {Horn, Lukas and Svoboda, Lennart and Engel, Simon and Prantl, Thomas and Kounev, Samuel},
-  booktitle = {WAHC 2026},
+  booktitle = {Proceedings of the 14th Workshop on Encrypted Computing & Applied Homomorphic Cryptography},
+  pages = {25–36},
+  publisher = {Association for Computing Machinery},
+  series = {WAHC '26},
   title = {Classification in the Dark: Performance Insights and Novel Methods for Homomorphic Binary Networks},
-  year = 2026
+  year = 2026,
+  doi = 10.1145/3847161.3858426
 }
 
 @inproceedings{HoSvEnPrKo-CookingDark2026,
